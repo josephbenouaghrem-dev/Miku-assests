@@ -1,0 +1,81 @@
+
+/**
+ * @name MikuOS
+ * @author Ben
+ * @version 1.0.0
+ * @description Hatsune Miku inspired Discord theme
+ */
+
+:root {
+    /* Miku palette */
+    --miku-cyan: #47EBE2;
+    --miku-teal: #39C5BB;
+    --miku-dark: #102D36;
+
+    /* Wallpaper */
+    --miku-wallpaper: url("vencord:///themes/miku.jpg");
+
+    /* Glass panels */
+    --miku-panel: rgba(10, 25, 35, 0.70);
+    --miku-panel-light: rgba(20, 55, 65, 0.55);
+}
+
+/* Main wallpaper */
+html, body, #app-mount {
+    background: transparent !important;
+}
+
+#app-mount {
+    position: relative;
+    isolation: isolate;
+    background-image: var(--miku-wallpaper) !important;
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Discord dark theme colours */
+.theme-dark {
+    --background-primary: rgba(10, 25, 35, 0.65);
+    --background-secondary: rgba(10, 25, 35, 0.72);
+    --background-secondary-alt: rgba(10, 25, 35, 0.60);
+    --background-tertiary: rgba(5, 15, 25, 0.75);
+    --background-floating: rgba(15, 35, 45, 0.94);
+
+    --background-base-low: rgba(10, 25, 35, 0.65);
+    --background-base-lower: rgba(5, 15, 25, 0.75);
+    --background-base-high: rgba(20, 55, 65, 0.65);
+
+    --text-link: var(--miku-cyan);
+    --brand-experiment: var(--miku-teal);
+    --brand-experiment-500: var(--miku-teal);
+}
+
+/* Cyan selection and highlights */
+::selection {
+    background: rgba(71, 235, 226, 0.35);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar-thumb {
+    background: rgba(71, 235, 226, 0.45) !important;
+    border-radius: 10px;
+}
+
+/* Buttons */
+button:hover {
+    transition: 0.2s ease;
+}
+
+/* Links */
+a {
+    color: var(--miku-cyan);
+}
+
+/* Discord panels */
+[class*="sidebar"],
+[class*="members"],
+[class*="chatContent"],
+[class*="container"] {
+    --brand-experiment: var(--miku-teal);
+}
